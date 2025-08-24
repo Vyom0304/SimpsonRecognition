@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 import joblib 
 
 img_size = 64 
-DIR = r"C:\Users\Vyom Patel\OneDrive\Desktop\AI\Simpson Recognition\simpsons_dataset"
+DIR = r".......Simpson Recognition\simpsons_dataset"
 
 characters = ["homer_simpson", "bart_simpson", "marge_simpson", "lisa_simpson", "maggie_simpson"]
 
@@ -79,3 +79,4 @@ cv.putText(img, f"{characters[pred]} ({prob:.2f})", (30, 50), cv.FONT_HERSHEY_SI
 cv.imshow("Simpsons Recognition", img)
 cv.waitKey(0)
 cv.destroyAllWindows()
+
